@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Light blue background */
+    background-color: #def1fc; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.calculator {
+    /* Dark grey-blue calculator body */
+    background-color: #333b47;
+    padding: 35px 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.display {
+    width: 100%;
+    height: 70px;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 35px;
+    text-align: right;
+    margin-bottom: 25px;
+    padding-right: 10px;
+    outline: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.btn {
+    width: 65px;
+    height: 65px;
+    background-color: #333b47;
+    border: none;
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    /* Neumorphic shadow effect (light top-left, dark bottom-right) */
+    box-shadow: -4px -4px 10px rgba(255, 255, 255, 0.06),
+                 5px 5px 12px rgba(0, 0, 0, 0.4);
+    transition: all 0.1s ease;
+}
+
+/* Push-in effect when clicking */
+.btn:active {
+    box-shadow: inset -3px -3px 8px rgba(255, 255, 255, 0.05),
+                inset 4px 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Highlight color for specific operators */
+.operator {
+    color: #1de0c3; 
+}
+
+/* Stretches the equals button over two grid spaces */
+.equals {
+    grid-column: span 2;
+    width: 100%;
+}
